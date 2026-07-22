@@ -1,5 +1,5 @@
 {
-  "client_id": "https://jimmy-beep-coder.github.io/hermes-lovable-oauth-client/client-metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/Jimmy-beep-coder/hermes-lovable-oauth-client@v1/client-metadata.json",
   "client_name": "Jimmy AI OS Hermes Agent",
   "client_uri": "https://github.com/Jimmy-beep-coder/hermes-lovable-oauth-client",
   "redirect_uris": [
