@@ -1,7 +1,6 @@
 {
   "client_id": "https://jimmy-beep-coder.github.io/hermes-lovable-oauth-client/client-metadata.json",
   "client_name": "Jimmy AI OS Hermes Agent",
-  "client_uri": "https://github.com/Jimmy-beep-coder/hermes-lovable-oauth-client",
   "redirect_uris": [
     "http://127.0.0.1:8765/callback"
   ],
@@ -13,5 +12,5 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "offline projects:read projects:write workspaces:read"
+  "scope": "offline projects:read projects:write projects:create workspaces:read workspaces:write"
 }
