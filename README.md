@@ -2,7 +2,7 @@
 
 Public, non-secret OAuth Client ID Metadata Document for Jimmy AI OS Hermes Agent.
 
-- Client document: `https://cdn.jsdelivr.net/gh/Jimmy-beep-coder/hermes-lovable-oauth-client@v1/client-metadata.json`
+- Client document: `https://jimmy-beep-coder.github.io/hermes-lovable-oauth-client/client-metadata.json`
 - OAuth flow: authorization code with PKCE
 - Client type: public (`token_endpoint_auth_method: none`)
 - Callback: fixed loopback listener on `127.0.0.1:8765`
